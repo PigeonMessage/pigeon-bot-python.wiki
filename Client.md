@@ -1,5 +1,3 @@
-# class PigeonClient
-
 ## Class Overview
 ```python
 class PigeonClient
