@@ -1,3 +1,9 @@
-Welcome to the pigeon-bot-python wiki!
+Welcome to the `pigeon-bot-python` wiki!
 
-future
+Navigation:
+- [Config](Config.md)
+- [Client](Client.md)
+- [Types](Types.md)
+- [Entities](Entities.md)
+- [HTTP Client](HTTP-Client.md)
+- [Websocket Client](Websocket-Client.md)
